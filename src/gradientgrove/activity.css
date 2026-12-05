@@ -957,3 +957,28 @@ pre {
     box-sizing: border-box;
     resize: vertical;
 }
+
+.python-output {
+    max-height: 20rem;
+    overflow-y: auto;
+}
+
+/* Give activities with embedded exercises more room. */
+.activity-stack:has(.exercise > p > iframe) {
+    width: min(100%, 1280px);
+}
+
+/* Scroll oversized embeds inside the exercise card. */
+.exercise > p:has(> iframe) {
+    overflow-x: auto;
+}
+
+.exercise > p > iframe {
+    display: block;
+}
+
+.exercise > p > iframe.playground {
+    min-width: 1024px;
+    max-width: 100%;
+    border: 0;
+}
